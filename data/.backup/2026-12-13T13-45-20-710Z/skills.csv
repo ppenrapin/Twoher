@@ -1,0 +1,41 @@
+skill_id,level,element,slot,role,pool,name,pattern,vfx,hits,interval,mult,radius,telegraph,aim_size,element_cycle,status,self_status,heal_ratio
+# ===== ดิน =====
+earth_bash,1,earth,1,melee,both,Shield Bash,single,burst,2,0.15,0.9,,,,,,shield:6:0.15,
+earth_provoke,1,earth,1,melee,both,Provoke,single,burst,1,0,1.0,,,,,,taunt:4|shield:4:0.1,
+earth_rock_toss,1,earth,1,ranged,both,Rock Toss,single,projectile,2,0.12,0.8,,,,,,,
+earth_rock_spike,1,earth,2,all,both,Rock Spike,circle,drop,3,0.15,0.6,100,1.0,,,slow:2,,
+earth_wall,1,earth,2,melee,both,Earth Wall,cleave,drop,2,0.2,0.7,100,,,,,shield:5:0.15,
+earth_shatter,1,earth,3,all,both,Earthshatter,circle,drop,4,0.15,0.9,120,1.4,1,,stun:1.5,,
+earth_bulwark,1,earth,3,melee,both,Bulwark Slam,circle,drop,3,0.15,0.85,110,1.3,1,,stun:1|vulnerable:4,,
+# ===== น้ำ =====
+water_mend,1,water,1,support,both,Mend,heal,,2,0.25,3,,,,,regen:5,,
+water_spray,1,water,1,ranged,both,Water Spray,single,projectile,2,0.12,0.7,,,,,soaked:3,,
+water_slash,1,water,1,melee,both,Tide Slash,single,burst,2,0.15,0.8,,,,,soaked:3,,
+water_bolt,1,water,2,ranged,both,Aqua Bolt,single,projectile,3,0.12,0.5,,,,,soaked:3,,
+water_wave,1,water,2,all,both,Tidal Wave,circle,drop,3,0.15,0.6,120,1.0,,,soaked:3,,
+water_grace,1,water,3,support,both,Tidal Grace,circle,drop,3,0.2,1.0,110,1.2,1,,,,0.25
+water_maelstrom,1,water,3,all,both,Maelstrom,circle,drop,6,0.14,0.5,140,1.5,2,,slow:3,,
+# ===== ไฟ =====
+fire_slash,1,fire,1,melee,both,Flame Slash,single,burst,3,0.1,0.6,,,,,,,
+fire_bolt,1,fire,1,ranged,both,Fire Bolt,single,projectile,4,0.1,0.45,,,,,burn:4,,
+fire_breath,1,fire,1,melee,monster,Flame Breath,cleave,burst,5,0.12,0.35,170,,,,burn:4,,
+fire_frenzy,1,fire,2,melee,both,Frenzy,cleave,burst,2,0.15,0.8,110,,,,,haste:4,
+fire_ball,1,fire,2,all,both,Fire Ball,circle,projectile,1,0,1.5,110,0.8,,,burn:4,,
+fire_meteor,1,fire,3,all,both,Meteor Storm,circle,drop,10,0.11,0.35,130,1.4,2,,burn:5:2,,
+fire_meteor,2,fire,3,all,both,Meteor Storm +,circle,drop,14,0.09,0.38,150,1.4,2,,burn:5:3,,
+fire_whirlwind,1,fire,3,melee,both,Inferno Whirlwind,circle,burst,6,0.12,0.7,110,1.2,1,,vulnerable:5,,
+# ===== สายฟ้า =====
+ltn_strafe,1,lightning,1,ranged,both,Triple Strafe,single,projectile,3,0.1,0.8,,,,,,,
+ltn_fist,1,lightning,1,melee,both,Thunder Fist,single,drop,3,0.12,0.6,,,,,shock:3,,
+ltn_shower,1,lightning,2,ranged,both,Arrow Shower,circle,projectile,4,0.12,0.5,110,0.8,,,slow:3,,
+ltn_chain,1,lightning,2,all,both,Chain Spark,circle,drop,4,0.12,0.45,140,0.8,,,shock:3,,
+ltn_rain,1,lightning,3,all,both,Thunder Rain,circle,drop,8,0.12,0.65,120,1.4,1,,slow:3,,
+ltn_cataclysm,1,lightning,3,melee,monster,Thunder Cataclysm,circle,drop,5,0.15,0.7,190,1.8,2,,stun:1.2,,
+# ===== พิษ =====
+psn_dart,1,poison,1,ranged,both,Venom Dart,single,projectile,2,0.12,0.7,,,,,poison:6:2,,
+psn_stab,1,poison,1,melee,both,Toxic Stab,single,burst,2,0.12,0.8,,,,,poison:5,,
+psn_hex,1,poison,2,all,both,Hex,single,drop,1,0,1.0,,,,,vulnerable:4|poison:6,,
+psn_miasma,1,poison,2,all,monster,Miasma,circle,drop,4,0.25,0.35,150,1.0,,,poison:8:3|vulnerable:4,,
+psn_plague,1,poison,3,all,both,Plague Cloud,circle,drop,6,0.18,0.4,130,1.4,2,,poison:8:3,,
+# ===== สกิลพิเศษ: ได้เฉพาะมอนที่มีครบ ไฟ+สายฟ้า+พิษ =====
+tri_cataclysm,1,fire,3,all,monster,Tri-Scale Cataclysm,circle,drop,9,0.14,0.45,260,2.0,,fire|lightning|poison,stun:1,,

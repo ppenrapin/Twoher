@@ -1,7 +1,8 @@
-monster_id,name,short,color,shape,size,hp,atk,armor,range,speed,atk_interval,role
-goblin,Goblin,g,#c0392b,circle,36,320,14,10,15,85,1.2,melee
-goblin_archer,Goblin Archer,a,#e67e22,circle,34,240,16,5,280,70,1.5,ranged
-goblin_shaman,Goblin Shaman,s,#16a085,circle,34,260,12,5,250,70,1.5,support
-orc,Orc Shieldbearer,O,#6d4c41,circle,52,450,20,45,18,70,1.4,melee
-ogre,Ogre,OG,#7b241c,rect,52,625,30,40,30,55,1.6,melee
-dragon,Dragon,DR,#4a148c,rect,51,800,30,50,40,50,1.5,melee
+monster_id,name,short,color,shape,size,hp,atk,armor,range,speed,atk_interval,role,sprite
+goblin,Goblin,g,#c0392b,circle,36,320,14,10,15,85,1.2,melee,
+goblin_archer,Goblin Archer,a,#e67e22,circle,34,240,16,5,280,70,1.5,ranged,
+goblin_shaman,Goblin Shaman,s,#16a085,circle,34,260,12,5,250,70,1.5,support,
+orc,Orc Shieldbearer,O,#6d4c41,circle,52,450,20,45,18,70,1.4,melee,
+ogre,Ogre,OG,#7b241c,rect,52,625,30,40,30,55,1.6,melee,
+dragon,Dragon,DR,#4a148c,rect,51,800,30,50,40,50,1.5,melee,
+testmon,ทดสอบ,,#ff0000,rect,40,100,100,100,15,100,1,melee,
