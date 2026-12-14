@@ -1,0 +1,17 @@
+# Executable files and folder
+data/.backup/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+
+# ละเว้นไฟล์ต้นฉบับ Asset ที่ใหญ่เกินไป  
+*.psd  
+*.blend  
+*.wav
+
+# OS generated files
+.DS_Store
+Thumbs.db

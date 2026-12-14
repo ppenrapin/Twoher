@@ -1,6 +1,0 @@
-rank,label,hp_mult,atk_mult,armor_add,gauge_mult,size_mult,boss_unit,boss_bar
-normal,ธรรมดา,1,1,0,1,1,0,head
-elite,พิเศษ,2,1.2,0,1,1,0,head
-miniboss,มินิบอส,4,1.5,10,1.2,1.5,1,head
-boss,บอส,8,1.8,0,1.2,2,1,head
-chapter_boss,บอสใหญ่,15,2,0,1.5,2.5,1,big
