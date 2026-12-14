@@ -1,0 +1,32 @@
+item_id,name,type,max_stack,rarity,def_bonus,atk_bonus,icon,desc
+coin,เหรียญทองแดง,junk,1,junk,0,0,coin_01.png,สกุลเงินพื้นฐานสำหรับซื้อขายทั่วไป
+weapon_common,ดาบเหล็กฝึกหัด,weapon,1,common,0,0,sword_common.png,อาวุธมาตรฐานสำหรับนักผจญภัยเริ่มต้น
+armor_heavy_common,เกราะเหล็กทหารเลว,armor_heavy,1,common,0,0,armor_heavy_common.png,ชุดเกราะหนักพื้นฐาน ป้องกันกายภาพได้ดี
+armor_light_common,ชุดหนังสัตว์ป่า,armor_light,1,common,0,0,armor_light_common.png,ชุดเกราะเบาคล่องตัว เพิ่มพลังโจมตีเล็กน้อย
+upg_weapon_common,หินลับมีดหยาบ,material,1,common,0,0,stone_atk_common.png,วัตถุดิบตีบวกอาวุธระดับ Common
+upg_armor_common,แผ่นเหล็กปะเกราะ,material,1,common,0,0,stone_def_common.png,วัตถุดิบตีบวกชุดเกราะระดับ Common
+weapon_uncommon,ดาบเหล็กกล้าชั้นดี,weapon,1,uncommon,0,0,sword_uncommon.png,อาวุธที่ตีขึ้นอย่างประณีต คมกริบกว่าปกติ
+armor_heavy_uncommon,เกราะอัศวินฝึกหัด,armor_heavy,1,uncommon,0,0,armor_heavy_uncommon.png,เกราะหนักเสริมเหล็กกล้า ทนทานต่อแรงกระแทก
+armor_light_uncommon,ชุดเกราะหนังหมาป่า,armor_light,1,uncommon,0,0,armor_light_uncommon.png,เกราะเบาน้ำหนักเบา ช่วยให้เคลื่อนไหวรวดเร็ว
+upg_weapon_uncommon,หินตีบวกอาวุธระดับกลาง,material,1,uncommon,0,0,stone_atk_uncommon.png,วัตถุดิบตีบวกอาวุธระดับ Uncommon
+upg_armor_uncommon,หินตีบวกเกราะระดับกลาง,material,1,uncommon,0,0,stone_def_uncommon.png,วัตถุดิบตีบวกชุดเกราะระดับ Uncommon
+weapon_rare,ดาบมิทริลประกายฟ้า,weapon,1,rare,0,0,sword_rare.png,อาวุธที่หลอมจากแร่มิทริล น้ำหนักเบาแต่ทรงพลัง
+armor_heavy_rare,เกราะหนักราชองครักษ์,armor_heavy,1,rare,0,0,armor_heavy_rare.png,ชุดเกราะหนักของหน่วยองครักษ์ ป้องกันสูงมาก
+armor_light_rare,ชุดคลุมนักล่าเงา,armor_light,1,rare,0,0,armor_light_rare.png,เกราะเบาสำหรับมือสังหาร เสริมพลังโจมตีอย่างดี
+upg_weapon_rare,ผลึกตีบวกอาวุธหายาก,material,1,rare,0,0,stone_atk_rare.png,วัตถุดิบตีบวกอาวุธระดับ Rare
+upg_armor_rare,ผลึกตีบวกเกราะหายาก,material,1,rare,0,0,stone_def_rare.png,วัตถุดิบตีบวกชุดเกราะระดับ Rare
+weapon_epic,ดาบเพลิงอสูรคลั่ง,weapon,1,epic,0,0,sword_epic.png,อาวุธต้องคำสาปที่แฝงเปลวไฟแห่งขุมนรก
+armor_heavy_epic,เกราะหนักขุนพลมังกร,armor_heavy,1,epic,0,0,armor_heavy_epic.png,เกราะหนักสลักลายมังกร ทนทานต่อเวทและกายภาพ
+armor_light_epic,ชุดเกราะเบาวายุทมิฬ,armor_light,1,epic,0,0,armor_light_epic.png,ชุดเกราะเบาที่หลอมรวมพลังแห่งสายลม
+upg_weapon_epic,ศิลาเวทตีบวกอาวุธ,material,1,epic,0,0,stone_atk_epic.png,วัตถุดิบตีบวกอาวุธระดับ Epic
+upg_armor_epic,ศิลาเวทตีบวกเกราะ,material,1,epic,0,0,stone_def_epic.png,วัตถุดิบตีบวกชุดเกราะระดับ Epic
+weapon_legendary,ดาบศักดิ์สิทธิ์เอ็กซ์คาลิเบอร์,weapon,1,legendary,0,0,sword_legendary.png,ดาบในตำนานที่เปล่งแสงศักดิ์สิทธิ์ทำลายความมืด
+armor_heavy_legendary,เกราะหนักราชันย์อมตะ,armor_heavy,1,legendary,0,0,armor_heavy_legendary.png,ชุดเกราะหนักในตำนานที่ไม่มีวันถูกทำลาย
+armor_light_legendary,ชุดเกราะเบาเทพแห่งเงา,armor_light,1,legendary,0,0,armor_light_legendary.png,ชุดเกราะเบาในตำนาน มอบพลังโจมตีดุจสายฟ้า
+upg_weapon_legendary,แก่นแท้ตีบวกอาวุธตำนาน,material,1,legendary,0,0,stone_atk_legendary.png,วัตถุดิบตีบวกอาวุธระดับ Legendary
+upg_armor_legendary,แก่นแท้ตีบวกเกราะตำนาน,material,1,legendary,0,0,stone_def_legendary.png,วัตถุดิบตีบวกชุดเกราะระดับ Legendary
+weapon_mythic,ศาสตราสวรรค์ผู้พิพากษา,weapon,1,mythic,0,0,sword_mythic.png,อาวุธระดับเทพเจ้าที่สามารถผ่ามิติได้
+armor_heavy_mythic,เกราะหนักเทวะผู้พิทักษ์,armor_heavy,1,mythic,0,0,armor_heavy_mythic.png,เกราะหนักระดับเทพเจ้า ปกป้องผู้สวมใส่จากทุกสรรพสิ่ง
+armor_light_mythic,อาภรณ์ดาราจักรไร้ลักษณ์,armor_light,1,mythic,0,0,armor_light_mythic.png,ชุดเกราะเบาระดับเทพเจ้า ผสานพลังแห่งดวงดาว
+upg_weapon_mythic,หยาดน้ำตาเทพตีบวกอาวุธ,material,1,mythic,0,0,stone_atk_mythic.png,วัตถุดิบตีบวกอาวุธระดับ Mythic
+upg_armor_mythic,หยาดน้ำตาเทพตีบวกเกราะ,material,1,mythic,0,0,stone_def_mythic.png,วัตถุดิบตีบวกชุดเกราะระดับ Mythic
