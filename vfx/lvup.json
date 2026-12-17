@@ -1,0 +1,207 @@
+{
+  "frames": {
+    "lvup1.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 168,
+        "h": 756
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 168,
+        "h": 756
+      },
+      "sourceSize": {
+        "w": 168,
+        "h": 756
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "lvup2.png": {
+      "frame": {
+        "x": 0,
+        "y": 756,
+        "w": 168,
+        "h": 756
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 168,
+        "h": 756
+      },
+      "sourceSize": {
+        "w": 168,
+        "h": 756
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "lvup3.png": {
+      "frame": {
+        "x": 168,
+        "y": 0,
+        "w": 168,
+        "h": 756
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 168,
+        "h": 756
+      },
+      "sourceSize": {
+        "w": 168,
+        "h": 756
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "lvup4.png": {
+      "frame": {
+        "x": 168,
+        "y": 756,
+        "w": 168,
+        "h": 756
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 168,
+        "h": 756
+      },
+      "sourceSize": {
+        "w": 168,
+        "h": 756
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "lvup5.png": {
+      "frame": {
+        "x": 336,
+        "y": 0,
+        "w": 168,
+        "h": 756
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 168,
+        "h": 756
+      },
+      "sourceSize": {
+        "w": 168,
+        "h": 756
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "lvup6.png": {
+      "frame": {
+        "x": 336,
+        "y": 756,
+        "w": 168,
+        "h": 756
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 168,
+        "h": 756
+      },
+      "sourceSize": {
+        "w": 168,
+        "h": 756
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "lvup7.png": {
+      "frame": {
+        "x": 504,
+        "y": 0,
+        "w": 168,
+        "h": 756
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 168,
+        "h": 756
+      },
+      "sourceSize": {
+        "w": 168,
+        "h": 756
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "lvup8.png": {
+      "frame": {
+        "x": 504,
+        "y": 756,
+        "w": 168,
+        "h": 756
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 168,
+        "h": 756
+      },
+      "sourceSize": {
+        "w": 168,
+        "h": 756
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "meta": {
+    "app": "http://free-tex-packer.com",
+    "version": "0.6.7",
+    "image": "lvup.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 672,
+      "h": 1512
+    },
+    "scale": 1
+  }
+}
