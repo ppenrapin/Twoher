@@ -1,8 +1,32 @@
 {
   "frames": {
-    "ui_title_banner_winged.png": {
+    "bg_middle.png": {
       "frame": {
         "x": 0,
+        "y": 0,
+        "w": 626,
+        "h": 864
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 626,
+        "h": 864
+      },
+      "sourceSize": {
+        "w": 626,
+        "h": 864
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ui_title_banner_winged.png": {
+      "frame": {
+        "x": 626,
         "y": 0,
         "w": 592,
         "h": 124
@@ -26,7 +50,7 @@
     },
     "panel_main_left.png": {
       "frame": {
-        "x": 592,
+        "x": 1218,
         "y": 0,
         "w": 423,
         "h": 282
@@ -50,166 +74,22 @@
     },
     "panel_upgrade_center.png": {
       "frame": {
-        "x": 0,
-        "y": 124,
-        "w": 373,
-        "h": 282
-      },
-      "rotated": false,
-      "trimmed": false,
-      "spriteSourceSize": {
-        "x": 0,
+        "x": 1641,
         "y": 0,
         "w": 373,
         "h": 282
       },
-      "sourceSize": {
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
         "w": 373,
         "h": 282
       },
-      "pivot": {
-        "x": 0.5,
-        "y": 0.5
-      }
-    },
-    "btn_action_secondary.png": {
-      "frame": {
-        "x": 373,
-        "y": 124,
-        "w": 205,
-        "h": 82
-      },
-      "rotated": false,
-      "trimmed": false,
-      "spriteSourceSize": {
-        "x": 0,
-        "y": 0,
-        "w": 205,
-        "h": 82
-      },
       "sourceSize": {
-        "w": 205,
-        "h": 82
-      },
-      "pivot": {
-        "x": 0.5,
-        "y": 0.5
-      }
-    },
-    "ui_tab_hover.png": {
-      "frame": {
-        "x": 373,
-        "y": 206,
-        "w": 192,
-        "h": 62
-      },
-      "rotated": false,
-      "trimmed": false,
-      "spriteSourceSize": {
-        "x": 0,
-        "y": 0,
-        "w": 192,
-        "h": 62
-      },
-      "sourceSize": {
-        "w": 192,
-        "h": 62
-      },
-      "pivot": {
-        "x": 0.5,
-        "y": 0.5
-      }
-    },
-    "ui_tab_normal.png": {
-      "frame": {
-        "x": 373,
-        "y": 268,
-        "w": 190,
-        "h": 62
-      },
-      "rotated": false,
-      "trimmed": false,
-      "spriteSourceSize": {
-        "x": 0,
-        "y": 0,
-        "w": 190,
-        "h": 62
-      },
-      "sourceSize": {
-        "w": 190,
-        "h": 62
-      },
-      "pivot": {
-        "x": 0.5,
-        "y": 0.5
-      }
-    },
-    "btn_action_disabled.png": {
-      "frame": {
-        "x": 563,
-        "y": 282,
-        "w": 247,
-        "h": 82
-      },
-      "rotated": false,
-      "trimmed": false,
-      "spriteSourceSize": {
-        "x": 0,
-        "y": 0,
-        "w": 247,
-        "h": 82
-      },
-      "sourceSize": {
-        "w": 247,
-        "h": 82
-      },
-      "pivot": {
-        "x": 0.5,
-        "y": 0.5
-      }
-    },
-    "ui_tab_active.png": {
-      "frame": {
-        "x": 373,
-        "y": 330,
-        "w": 189,
-        "h": 62
-      },
-      "rotated": false,
-      "trimmed": false,
-      "spriteSourceSize": {
-        "x": 0,
-        "y": 0,
-        "w": 189,
-        "h": 62
-      },
-      "sourceSize": {
-        "w": 189,
-        "h": 62
-      },
-      "pivot": {
-        "x": 0.5,
-        "y": 0.5
-      }
-    },
-    "decor_wing_right.png": {
-      "frame": {
-        "x": 810,
-        "y": 282,
-        "w": 180,
-        "h": 55
-      },
-      "rotated": false,
-      "trimmed": false,
-      "spriteSourceSize": {
-        "x": 0,
-        "y": 0,
-        "w": 180,
-        "h": 55
-      },
-      "sourceSize": {
-        "w": 180,
-        "h": 55
+        "w": 373,
+        "h": 282
       },
       "pivot": {
         "x": 0.5,
@@ -218,8 +98,8 @@
     },
     "btn_arrow_left.png": {
       "frame": {
-        "x": 990,
-        "y": 282,
+        "x": 2014,
+        "y": 0,
         "w": 34,
         "h": 43
       },
@@ -242,8 +122,8 @@
     },
     "btn_arrow_right.png": {
       "frame": {
-        "x": 990,
-        "y": 325,
+        "x": 2014,
+        "y": 43,
         "w": 34,
         "h": 43
       },
@@ -264,48 +144,24 @@
         "y": 0.5
       }
     },
-    "panel_side_tall.png": {
+    "btn_action_disabled.png": {
       "frame": {
-        "x": 810,
-        "y": 337,
-        "w": 177,
-        "h": 282
+        "x": 626,
+        "y": 124,
+        "w": 247,
+        "h": 82
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 177,
-        "h": 282
+        "w": 247,
+        "h": 82
       },
       "sourceSize": {
-        "w": 177,
-        "h": 282
-      },
-      "pivot": {
-        "x": 0.5,
-        "y": 0.5
-      }
-    },
-    "icon_currency_gem.png": {
-      "frame": {
-        "x": 987,
-        "y": 368,
-        "w": 35,
-        "h": 39
-      },
-      "rotated": false,
-      "trimmed": false,
-      "spriteSourceSize": {
-        "x": 0,
-        "y": 0,
-        "w": 35,
-        "h": 39
-      },
-      "sourceSize": {
-        "w": 35,
-        "h": 39
+        "w": 247,
+        "h": 82
       },
       "pivot": {
         "x": 0.5,
@@ -314,8 +170,8 @@
     },
     "btn_action_primary.png": {
       "frame": {
-        "x": 562,
-        "y": 364,
+        "x": 873,
+        "y": 124,
         "w": 242,
         "h": 82
       },
@@ -336,24 +192,24 @@
         "y": 0.5
       }
     },
-    "decor_wing_left.png": {
+    "slot_empty_rivet.png": {
       "frame": {
-        "x": 373,
-        "y": 392,
-        "w": 177,
-        "h": 55
+        "x": 1115,
+        "y": 124,
+        "w": 102,
+        "h": 104
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 177,
-        "h": 55
+        "w": 102,
+        "h": 104
       },
       "sourceSize": {
-        "w": 177,
-        "h": 55
+        "w": 102,
+        "h": 104
       },
       "pivot": {
         "x": 0.5,
@@ -362,8 +218,8 @@
     },
     "panel_sub_small.png": {
       "frame": {
-        "x": 550,
-        "y": 446,
+        "x": 626,
+        "y": 206,
         "w": 230,
         "h": 147
       },
@@ -384,10 +240,34 @@
         "y": 0.5
       }
     },
+    "btn_action_secondary.png": {
+      "frame": {
+        "x": 856,
+        "y": 206,
+        "w": 205,
+        "h": 82
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 205,
+        "h": 82
+      },
+      "sourceSize": {
+        "w": 205,
+        "h": 82
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
     "bar_track_bottom.png": {
       "frame": {
-        "x": 0,
-        "y": 406,
+        "x": 1061,
+        "y": 228,
         "w": 153,
         "h": 43
       },
@@ -410,8 +290,8 @@
     },
     "bar_track_top.png": {
       "frame": {
-        "x": 153,
-        "y": 406,
+        "x": 1061,
+        "y": 271,
         "w": 153,
         "h": 39
       },
@@ -432,24 +312,48 @@
         "y": 0.5
       }
     },
-    "item_armor_plate.png": {
+    "ui_tab_hover.png": {
       "frame": {
-        "x": 306,
-        "y": 406,
-        "w": 67,
-        "h": 70
+        "x": 856,
+        "y": 288,
+        "w": 192,
+        "h": 62
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 67,
-        "h": 70
+        "w": 192,
+        "h": 62
       },
       "sourceSize": {
-        "w": 67,
-        "h": 70
+        "w": 192,
+        "h": 62
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ui_tab_normal.png": {
+      "frame": {
+        "x": 1214,
+        "y": 282,
+        "w": 190,
+        "h": 62
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 190,
+        "h": 62
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 62
       },
       "pivot": {
         "x": 0.5,
@@ -458,8 +362,8 @@
     },
     "ar_fill_mp.png": {
       "frame": {
-        "x": 153,
-        "y": 447,
+        "x": 1048,
+        "y": 310,
         "w": 150,
         "h": 43
       },
@@ -480,10 +384,154 @@
         "y": 0.5
       }
     },
+    "ui_tab_active.png": {
+      "frame": {
+        "x": 856,
+        "y": 350,
+        "w": 189,
+        "h": 62
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 189,
+        "h": 62
+      },
+      "sourceSize": {
+        "w": 189,
+        "h": 62
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "decor_wing_right.png": {
+      "frame": {
+        "x": 626,
+        "y": 353,
+        "w": 180,
+        "h": 55
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 180,
+        "h": 55
+      },
+      "sourceSize": {
+        "w": 180,
+        "h": 55
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "icon_tab_upgrade.png": {
+      "frame": {
+        "x": 806,
+        "y": 353,
+        "w": 49,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 49,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 49,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "icon_tab_bag.png": {
+      "frame": {
+        "x": 806,
+        "y": 401,
+        "w": 46,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 46,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 46,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "panel_side_tall.png": {
+      "frame": {
+        "x": 626,
+        "y": 408,
+        "w": 177,
+        "h": 282
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 177,
+        "h": 282
+      },
+      "sourceSize": {
+        "w": 177,
+        "h": 282
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "decor_wing_left.png": {
+      "frame": {
+        "x": 1404,
+        "y": 282,
+        "w": 177,
+        "h": 55
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 177,
+        "h": 55
+      },
+      "sourceSize": {
+        "w": 177,
+        "h": 55
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
     "bar_fill_hp.png": {
       "frame": {
-        "x": 0,
-        "y": 449,
+        "x": 1581,
+        "y": 282,
         "w": 150,
         "h": 39
       },
@@ -506,8 +554,8 @@
     },
     "slot_selected_glow.png": {
       "frame": {
-        "x": 0,
-        "y": 488,
+        "x": 1731,
+        "y": 282,
         "w": 107,
         "h": 104
       },
@@ -522,174 +570,6 @@
       "sourceSize": {
         "w": 107,
         "h": 104
-      },
-      "pivot": {
-        "x": 0.5,
-        "y": 0.5
-      }
-    },
-    "icon_tab_bag.png": {
-      "frame": {
-        "x": 107,
-        "y": 488,
-        "w": 46,
-        "h": 48
-      },
-      "rotated": false,
-      "trimmed": false,
-      "spriteSourceSize": {
-        "x": 0,
-        "y": 0,
-        "w": 46,
-        "h": 48
-      },
-      "sourceSize": {
-        "w": 46,
-        "h": 48
-      },
-      "pivot": {
-        "x": 0.5,
-        "y": 0.5
-      }
-    },
-    "icon_tab_storage.png": {
-      "frame": {
-        "x": 107,
-        "y": 536,
-        "w": 44,
-        "h": 48
-      },
-      "rotated": false,
-      "trimmed": false,
-      "spriteSourceSize": {
-        "x": 0,
-        "y": 0,
-        "w": 44,
-        "h": 48
-      },
-      "sourceSize": {
-        "w": 44,
-        "h": 48
-      },
-      "pivot": {
-        "x": 0.5,
-        "y": 0.5
-      }
-    },
-    "slot_empty_rivet.png": {
-      "frame": {
-        "x": 373,
-        "y": 447,
-        "w": 102,
-        "h": 104
-      },
-      "rotated": false,
-      "trimmed": false,
-      "spriteSourceSize": {
-        "x": 0,
-        "y": 0,
-        "w": 102,
-        "h": 104
-      },
-      "sourceSize": {
-        "w": 102,
-        "h": 104
-      },
-      "pivot": {
-        "x": 0.5,
-        "y": 0.5
-      }
-    },
-    "item_crystal_purple.png": {
-      "frame": {
-        "x": 303,
-        "y": 476,
-        "w": 70,
-        "h": 70
-      },
-      "rotated": false,
-      "trimmed": false,
-      "spriteSourceSize": {
-        "x": 0,
-        "y": 0,
-        "w": 70,
-        "h": 70
-      },
-      "sourceSize": {
-        "w": 70,
-        "h": 70
-      },
-      "pivot": {
-        "x": 0.5,
-        "y": 0.5
-      }
-    },
-    "item_potion_mana.png": {
-      "frame": {
-        "x": 303,
-        "y": 546,
-        "w": 70,
-        "h": 70
-      },
-      "rotated": false,
-      "trimmed": false,
-      "spriteSourceSize": {
-        "x": 0,
-        "y": 0,
-        "w": 70,
-        "h": 70
-      },
-      "sourceSize": {
-        "w": 70,
-        "h": 70
-      },
-      "pivot": {
-        "x": 0.5,
-        "y": 0.5
-      }
-    },
-    "item_boots_iron.png": {
-      "frame": {
-        "x": 475,
-        "y": 447,
-        "w": 71,
-        "h": 70
-      },
-      "rotated": false,
-      "trimmed": false,
-      "spriteSourceSize": {
-        "x": 0,
-        "y": 0,
-        "w": 71,
-        "h": 70
-      },
-      "sourceSize": {
-        "w": 71,
-        "h": 70
-      },
-      "pivot": {
-        "x": 0.5,
-        "y": 0.5
-      }
-    },
-    "item_ingot_metal.png": {
-      "frame": {
-        "x": 475,
-        "y": 517,
-        "w": 71,
-        "h": 70
-      },
-      "rotated": false,
-      "trimmed": false,
-      "spriteSourceSize": {
-        "x": 0,
-        "y": 0,
-        "w": 71,
-        "h": 70
-      },
-      "sourceSize": {
-        "w": 71,
-        "h": 70
       },
       "pivot": {
         "x": 0.5,
@@ -698,8 +578,8 @@
     },
     "slot_empty_plain.png": {
       "frame": {
-        "x": 373,
-        "y": 551,
+        "x": 1581,
+        "y": 321,
         "w": 97,
         "h": 105
       },
@@ -720,59 +600,11 @@
         "y": 0.5
       }
     },
-    "panel_mini_label.png": {
+    "icon_tab_storage.png": {
       "frame": {
-        "x": 470,
-        "y": 587,
-        "w": 78,
-        "h": 43
-      },
-      "rotated": false,
-      "trimmed": false,
-      "spriteSourceSize": {
-        "x": 0,
-        "y": 0,
-        "w": 78,
-        "h": 43
-      },
-      "sourceSize": {
-        "w": 78,
-        "h": 43
-      },
-      "pivot": {
-        "x": 0.5,
-        "y": 0.5
-      }
-    },
-    "badge_tag_gray.png": {
-      "frame": {
-        "x": 153,
-        "y": 490,
-        "w": 96,
-        "h": 43
-      },
-      "rotated": false,
-      "trimmed": false,
-      "spriteSourceSize": {
-        "x": 0,
-        "y": 0,
-        "w": 96,
-        "h": 43
-      },
-      "sourceSize": {
-        "w": 96,
-        "h": 43
-      },
-      "pivot": {
-        "x": 0.5,
-        "y": 0.5
-      }
-    },
-    "icon_tab_upgrade.png": {
-      "frame": {
-        "x": 249,
-        "y": 490,
-        "w": 49,
+        "x": 1678,
+        "y": 321,
+        "w": 44,
         "h": 48
       },
       "rotated": false,
@@ -780,36 +612,12 @@
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 49,
+        "w": 44,
         "h": 48
       },
       "sourceSize": {
-        "w": 49,
+        "w": 44,
         "h": 48
-      },
-      "pivot": {
-        "x": 0.5,
-        "y": 0.5
-      }
-    },
-    "badge_tag_gold.png": {
-      "frame": {
-        "x": 153,
-        "y": 533,
-        "w": 96,
-        "h": 39
-      },
-      "rotated": false,
-      "trimmed": false,
-      "spriteSourceSize": {
-        "x": 0,
-        "y": 0,
-        "w": 96,
-        "h": 39
-      },
-      "sourceSize": {
-        "w": 96,
-        "h": 39
       },
       "pivot": {
         "x": 0.5,
@@ -818,8 +626,8 @@
     },
     "icon_tab_equip.png": {
       "frame": {
-        "x": 249,
-        "y": 538,
+        "x": 1678,
+        "y": 369,
         "w": 41,
         "h": 48
       },
@@ -834,6 +642,102 @@
       "sourceSize": {
         "w": 41,
         "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "badge_tag_gray.png": {
+      "frame": {
+        "x": 1404,
+        "y": 337,
+        "w": 96,
+        "h": 43
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 43
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 43
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "panel_mini_label.png": {
+      "frame": {
+        "x": 1500,
+        "y": 337,
+        "w": 78,
+        "h": 43
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 78,
+        "h": 43
+      },
+      "sourceSize": {
+        "w": 78,
+        "h": 43
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "item_boots_iron.png": {
+      "frame": {
+        "x": 1500,
+        "y": 380,
+        "w": 71,
+        "h": 70
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 71,
+        "h": 70
+      },
+      "sourceSize": {
+        "w": 71,
+        "h": 70
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "badge_tag_gold.png": {
+      "frame": {
+        "x": 1198,
+        "y": 344,
+        "w": 96,
+        "h": 39
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 39
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 39
       },
       "pivot": {
         "x": 0.5,
@@ -842,8 +746,8 @@
     },
     "decor_corner_tl.png": {
       "frame": {
-        "x": 151,
-        "y": 572,
+        "x": 1294,
+        "y": 344,
         "w": 92,
         "h": 89
       },
@@ -864,10 +768,58 @@
         "y": 0.5
       }
     },
+    "decor_corner_tr.png": {
+      "frame": {
+        "x": 1198,
+        "y": 383,
+        "w": 88,
+        "h": 89
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 89
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 89
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "item_ingot_metal.png": {
+      "frame": {
+        "x": 1386,
+        "y": 380,
+        "w": 71,
+        "h": 70
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 71,
+        "h": 70
+      },
+      "sourceSize": {
+        "w": 71,
+        "h": 70
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
     "icon_tab_status.png": {
       "frame": {
-        "x": 107,
-        "y": 584,
+        "x": 1457,
+        "y": 380,
         "w": 40,
         "h": 48
       },
@@ -890,8 +842,8 @@
     },
     "icon_currency_gold.png": {
       "frame": {
-        "x": 107,
-        "y": 632,
+        "x": 1457,
+        "y": 428,
         "w": 38,
         "h": 39
       },
@@ -906,30 +858,6 @@
       "sourceSize": {
         "w": 38,
         "h": 39
-      },
-      "pivot": {
-        "x": 0.5,
-        "y": 0.5
-      }
-    },
-    "decor_corner_tr.png": {
-      "frame": {
-        "x": 0,
-        "y": 592,
-        "w": 88,
-        "h": 89
-      },
-      "rotated": false,
-      "trimmed": false,
-      "spriteSourceSize": {
-        "x": 0,
-        "y": 0,
-        "w": 88,
-        "h": 89
-      },
-      "sourceSize": {
-        "w": 88,
-        "h": 89
       },
       "pivot": {
         "x": 0.5,
@@ -938,8 +866,8 @@
     },
     "item_potion_hp.png": {
       "frame": {
-        "x": 243,
-        "y": 616,
+        "x": 1286,
+        "y": 433,
         "w": 71,
         "h": 70
       },
@@ -953,6 +881,54 @@
       },
       "sourceSize": {
         "w": 71,
+        "h": 70
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "item_crystal_purple.png": {
+      "frame": {
+        "x": 1286,
+        "y": 503,
+        "w": 70,
+        "h": 70
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 70,
+        "h": 70
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "item_potion_mana.png": {
+      "frame": {
+        "x": 1357,
+        "y": 450,
+        "w": 70,
+        "h": 70
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 70,
+        "h": 70
+      },
+      "sourceSize": {
+        "w": 70,
         "h": 70
       },
       "pivot": {
@@ -962,8 +938,8 @@
     },
     "item_scroll_old.png": {
       "frame": {
-        "x": 145,
-        "y": 661,
+        "x": 1045,
+        "y": 353,
         "w": 69,
         "h": 70
       },
@@ -986,8 +962,8 @@
     },
     "item_stone_upgrade.png": {
       "frame": {
-        "x": 145,
-        "y": 731,
+        "x": 1114,
+        "y": 353,
         "w": 69,
         "h": 70
       },
@@ -1010,8 +986,8 @@
     },
     "item_glove_leather.png": {
       "frame": {
-        "x": 0,
-        "y": 681,
+        "x": 1114,
+        "y": 423,
         "w": 68,
         "h": 70
       },
@@ -1034,8 +1010,8 @@
     },
     "item_helm_iron.png": {
       "frame": {
-        "x": 68,
-        "y": 681,
+        "x": 1182,
+        "y": 472,
         "w": 68,
         "h": 70
       },
@@ -1056,10 +1032,34 @@
         "y": 0.5
       }
     },
+    "icon_currency_gem.png": {
+      "frame": {
+        "x": 1250,
+        "y": 472,
+        "w": 35,
+        "h": 39
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 35,
+        "h": 39
+      },
+      "sourceSize": {
+        "w": 35,
+        "h": 39
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
     "item_ring_gold.png": {
       "frame": {
-        "x": 0,
-        "y": 751,
+        "x": 852,
+        "y": 412,
         "w": 68,
         "h": 70
       },
@@ -1082,8 +1082,8 @@
     },
     "item_sword_basic.png": {
       "frame": {
-        "x": 68,
-        "y": 751,
+        "x": 920,
+        "y": 412,
         "w": 68,
         "h": 70
       },
@@ -1104,10 +1104,34 @@
         "y": 0.5
       }
     },
+    "item_armor_plate.png": {
+      "frame": {
+        "x": 988,
+        "y": 423,
+        "w": 67,
+        "h": 70
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 67,
+        "h": 70
+      },
+      "sourceSize": {
+        "w": 67,
+        "h": 70
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
     "item_ore_stone.png": {
       "frame": {
-        "x": 0,
-        "y": 821,
+        "x": 803,
+        "y": 482,
         "w": 65,
         "h": 70
       },
@@ -1130,8 +1154,8 @@
     },
     "item_potion_mp.png": {
       "frame": {
-        "x": 0,
-        "y": 891,
+        "x": 868,
+        "y": 482,
         "w": 65,
         "h": 70
       },
@@ -1154,8 +1178,8 @@
     },
     "btn_close.png": {
       "frame": {
-        "x": 0,
-        "y": 961,
+        "x": 1838,
+        "y": 282,
         "w": 63,
         "h": 62
       },
@@ -1183,8 +1207,8 @@
     "image": "InventoryPanel.png",
     "format": "RGBA8888",
     "size": {
-      "w": 1024,
-      "h": 1023
+      "w": 2048,
+      "h": 864
     },
     "scale": 1
   }
