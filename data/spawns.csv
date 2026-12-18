@@ -99,8 +99,8 @@ chapter_id,node,wave,monster,rank,count,element,name,hp,hp_mult,atk_mult,gauge_m
 2,9,2,orc,boss,4,earth|fire|lightning,,,,,,,"10:1,10:3,10:4,10:5"
 2,9,3,orc,boss,2,earth|fire|lightning,,,,,,,"10:3,10:5"
 2,9,3,goblin_shaman,boss,2,earth|fire|lightning|poison,,,,,,,"14:5,13:2"
-2,10,1,goblin,normal,4,earth|fire|poison,,,,,,,"10:2,11:1,11:4,12:5"
-2,10,2,orc,normal,4,earth|fire|lightning,,,,,,,"10:2,12:3,12:5,10:5"
-2,10,3,ogre,normal,4,earth|lightning|poison|fire|water,,,,,,,"10:2,13:2,10:5,13:5"
+2,10,1,goblin,boss,4,earth|fire|poison,,,,,,,"10:2,11:1,11:4,12:5"
+2,10,2,orc,boss,4,earth|fire|lightning,,,,,,,"10:2,12:3,12:5,10:5"
+2,10,3,ogre,boss,4,earth|lightning|poison|fire|water,,,,,,,"10:2,13:2,10:5,13:5"
 2,10,4,dragon,chapter_boss,4,poison|lightning|fire|water|earth,แฝดมัง กือ ด่านแรก,,,,,,"12:0,12:5,14:2,10:3"
 3,1,1,goblin,normal,1,earth,,,,,,,
